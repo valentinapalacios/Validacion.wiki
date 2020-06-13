@@ -1,3 +1,3 @@
-Welcome to the Validacion wiki!
+Welcome to the :l wiki!
 
 Hola
